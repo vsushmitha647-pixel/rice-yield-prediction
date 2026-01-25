@@ -47,22 +47,6 @@ The project features a full-stack implementation:
 
 ---
 
-## 📸 Screenshots / Demo
-
-### Web Dashboard
-> *Placeholder: Add a screenshot of your `index.html` interface here.*
-```markdown
-![Dashboard UI](https://your-link-here.com/dashboard.png)
-```
-
-### Prediction Result
-> *Placeholder: Add a screenshot of the prediction output here.*
-```markdown
-![Prediction Result](https://your-link-here.com/result.png)
-```
-
----
-
 ## 📂 Project Structure
 
 ```bash
